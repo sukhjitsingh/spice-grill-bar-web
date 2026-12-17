@@ -69,7 +69,9 @@ export default defineConfig({
     // The host answers 403 for any path starting with "~", so Partytown's default
     // /~partytown/ never loads in production. Serve its files from /partytown/.
     // Layout.astro carries the matching view-transition hook for this path.
-    partytown({ config: { lib: '/partytown/', forward: ['dataLayer.push'] } }),
+    // `gtag` is forwarded so public/scripts/track-clicks.js can send Call and Directions
+    // click events from the main thread to the worker's gtag.
+    partytown({ config: { lib: '/partytown/', forward: ['dataLayer.push', 'gtag'] } }),
   ],
   devToolbar: { enabled: false },
 });

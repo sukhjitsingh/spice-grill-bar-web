@@ -106,6 +106,8 @@ Import alias `@/*` resolves to `src/*`.
 
 Google Analytics runs via GTM with **Partytown** for off-main-thread execution. The GTM script is in `/public/scripts/gtm.js`. Never block the main thread with analytics — keep Partytown configuration in `astro.config.mjs`.
 
+`public/scripts/track-clicks.js` runs on the main thread and sends `call_click` (any `tel:` link) and `directions_click` (Google Maps links and links to `/directions/`, with `directions_type` `google_maps` or `directions_page`) through the `gtag` stub that Partytown forwards to the worker (`forward: ['dataLayer.push', 'gtag']`; `gtm.js` sets `window.gtag`). GA4's enhanced measurement never reports `tel:` taps. Both events are meant to be marked as key events in GA4 Admin, so a visitor who calls or asks for directions counts as an engaged session, not a bounce. New Call or Directions links need nothing extra: the listener matches by `href`.
+
 Partytown's worker files are served from **`/partytown/`**, not the default `/~partytown/`: Hostinger answers 403 for any path that starts with `~`, which silently stops GTM/GA4 from loading. `Layout.astro` has a small inline `astro:before-swap` script that carries Partytown's sandbox iframe across view transitions for this path (the integration only does that for its default path). `robots.txt` disallows the retired `/~partytown/` and the bare `/partytown/` directory.
 
 ### Deployment

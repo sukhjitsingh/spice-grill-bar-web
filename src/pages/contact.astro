@@ -1,0 +1,158 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const linkClass =
+  'text-primary-container underline underline-offset-2 hover:opacity-80 transition-opacity';
+
+const contactPageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ContactPage',
+  '@id': 'https://spicegrillbar66.com/contact/#webpage',
+  url: 'https://spicegrillbar66.com/contact/',
+  name: 'Contact Spice Grill & Bar',
+  description:
+    'Phone, address, hours, online ordering and social links for Spice Grill & Bar in Ash Fork, AZ.',
+  isPartOf: { '@id': 'https://spicegrillbar66.com/#website' },
+  about: { '@id': 'https://spicegrillbar66.com/#restaurant' },
+  mainEntity: { '@id': 'https://spicegrillbar66.com/#restaurant' },
+  speakable: {
+    '@type': 'SpeakableSpecification',
+    cssSelector: ['.speakable-heading', '.speakable-lead', '.speakable-hours'],
+  },
+};
+---
+
+<Layout
+  title="Contact Spice Grill & Bar | Phone, Address & Hours, Ash Fork AZ"
+  description="Call Spice Grill & Bar at (928) 277-1292 or visit us at 33 Lewis Ave, Ash Fork, AZ 86320, off I-40 Exit 146. Hours, online ordering and social links."
+  ogTitle="Contact Spice Grill & Bar — (928) 277-1292"
+  ogDescription="Phone, address, hours and online ordering for Spice Grill & Bar at I-40 Exit 146 in Ash Fork, AZ."
+>
+  <main class="pt-32 pb-24 px-6 bg-surface-container-lowest min-h-screen">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="speakable-heading text-[1.875rem] md:text-display-md text-on-surface mb-6">
+        Contact <span class="text-primary-container">Spice Grill &amp; Bar</span>
+      </h1>
+
+      <p class="speakable-lead text-body-lg text-on-surface-variant mb-12">
+        The fastest way to reach Spice Grill &amp; Bar is to call (928) 277-1292 during opening
+        hours. The restaurant is at 33 Lewis Ave, Ash Fork, Arizona 86320, right off I-40 Exit 146
+        on historic Route 66.
+      </p>
+
+      <section class="mb-12" aria-labelledby="contact-phone">
+        <h2 id="contact-phone" class="text-heading-lg text-on-surface mb-6">Phone</h2>
+        <div class="bg-surface-container p-8 rounded-2xl">
+          <p class="text-body-lg text-on-surface-variant mb-4">
+            Call us for takeout orders, large parties, event questions or anything else.
+          </p>
+          <a
+            href="tel:+19282771292"
+            class="inline-block bg-primary-container text-on-primary-container font-semibold px-6 py-3 rounded-xl hover:bg-primary-container/90 transition-colors"
+            aria-label="Call Spice Grill & Bar at (928) 277-1292"
+          >
+            (928) 277-1292
+          </a>
+        </div>
+      </section>
+
+      <section class="mb-12" aria-labelledby="contact-address">
+        <h2 id="contact-address" class="text-heading-lg text-on-surface mb-6">Address</h2>
+        <div class="bg-surface-container p-8 rounded-2xl">
+          <address class="not-italic text-body-lg text-on-surface mb-4">
+            Spice Grill &amp; Bar<br />
+            33 Lewis Ave<br />
+            Ash Fork, AZ 86320<br />
+            United States
+          </address>
+          <p class="text-body-lg text-on-surface-variant mb-4">
+            Take I-40 Exit 146 into Ash Fork. Car and motorcycle parking is on site, and RVs and
+            trucks can park across the road at the truck stop. See
+            <a href="/directions/" class={linkClass}>driving directions from seven cities</a>
+            for turn-by-turn routes from Flagstaff, Williams, Kingman, Phoenix, Las Vegas and more.
+          </p>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Spice+Grill+%26+Bar+33+Lewis+Ave+Ash+Fork+AZ+86320"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-block bg-surface-container-high text-on-surface font-semibold px-6 py-3 rounded-xl hover:bg-surface-container-highest transition-colors"
+          >
+            Open in Google Maps
+          </a>
+        </div>
+      </section>
+
+      <section class="mb-12" aria-labelledby="contact-hours">
+        <h2 id="contact-hours" class="text-heading-lg text-on-surface mb-6">Hours</h2>
+        <p class="speakable-hours text-body-lg text-on-surface-variant">
+          Spice Grill &amp; Bar is open Monday, Tuesday and Thursday from 8 AM to 9 PM, and Friday
+          through Sunday from 8 AM to 10 PM. We are closed on Wednesdays.
+        </p>
+      </section>
+
+      <section class="mb-12" aria-labelledby="contact-order">
+        <h2 id="contact-order" class="text-heading-lg text-on-surface mb-6">
+          Takeout and Online Orders
+        </h2>
+        <p class="text-body-lg text-on-surface-variant mb-6">
+          Order online for pickup or curbside through Toast, or call the restaurant. Browse
+          <a href="/menu/" class={linkClass}>the full menu with prices</a> before you order. We do not
+          take reservations; walk-ins are welcome, and larger groups can call ahead to check availability.
+        </p>
+        <a
+          href="https://order.toasttab.com/online/spice-grill-bar-33-lewis-ave"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-block bg-primary-container text-on-primary-container font-semibold px-6 py-3 rounded-xl hover:bg-primary-container/90 transition-colors"
+        >
+          Order online on Toast
+        </a>
+      </section>
+
+      <section class="mb-12" aria-labelledby="contact-social">
+        <h2 id="contact-social" class="text-heading-lg text-on-surface mb-6">Social Media</h2>
+        <p class="text-body-lg text-on-surface-variant mb-6">
+          Follow us for specials and event announcements, or check
+          <a href="/events/" class={linkClass}>upcoming Karaoke and Paint &amp; Sip nights</a>.
+        </p>
+        <ul class="flex flex-col sm:flex-row gap-4">
+          <li>
+            <a
+              href="https://www.instagram.com/panjabi_dhaba_sgb"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-surface-container text-on-surface font-semibold px-6 py-3 rounded-xl hover:bg-surface-container-high transition-colors"
+            >
+              Instagram: @panjabi_dhaba_sgb
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.facebook.com/profile.php?id=61566349169122"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-surface-container text-on-surface font-semibold px-6 py-3 rounded-xl hover:bg-surface-container-high transition-colors"
+            >
+              Facebook
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="contact-more">
+        <h2 id="contact-more" class="text-heading-lg text-on-surface mb-6">More Questions</h2>
+        <p class="text-body-lg text-on-surface-variant">
+          Parking, payment, dietary options and takeout are covered in our
+          <a href="/faq/" class={linkClass}>frequently asked questions</a>. How this website handles
+          your information is described in our <a href="/privacy/" class={linkClass}
+            >privacy policy</a
+          >, and the rules for using it are in our <a href="/terms/" class={linkClass}
+            >terms of use</a
+          >.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(contactPageSchema)} />
+</Layout>

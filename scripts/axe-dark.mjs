@@ -17,6 +17,9 @@ const PAGES = [
   '/faq/',
   '/events/',
   '/menu/',
+  '/contact/',
+  '/privacy/',
+  '/terms/',
 ];
 const WCAG_TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'];
 const BASE = 'http://localhost:4321';

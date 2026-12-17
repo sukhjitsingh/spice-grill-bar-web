@@ -1,0 +1,162 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+// Bump when the wording below changes.
+const LAST_UPDATED = '2026-12-17';
+const lastUpdatedLabel = new Date(`${LAST_UPDATED}T12:00:00Z`).toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+});
+
+const linkClass =
+  'text-primary-container underline underline-offset-2 hover:opacity-80 transition-opacity';
+
+const termsSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': 'https://spicegrillbar66.com/terms/#webpage',
+  url: 'https://spicegrillbar66.com/terms/',
+  name: 'Terms of Use',
+  isPartOf: { '@id': 'https://spicegrillbar66.com/#website' },
+  publisher: { '@id': 'https://spicegrillbar66.com/#organization' },
+  dateModified: LAST_UPDATED,
+  inLanguage: 'en',
+};
+---
+
+<Layout
+  title="Terms of Use | Spice Grill & Bar, Ash Fork, AZ"
+  description="Terms for using the Spice Grill & Bar website: menu prices and hours, online ordering through Toast, allergy information, reviews, links and Arizona law."
+  ogTitle="Terms of Use — Spice Grill & Bar"
+  ogDescription="The terms that apply when you use the Spice Grill & Bar website in Ash Fork, AZ."
+>
+  <main class="pt-32 pb-24 px-6 bg-surface-container-lowest min-h-screen">
+    <article class="max-w-3xl mx-auto text-body-lg text-on-surface-variant">
+      <h1 class="text-[1.875rem] md:text-display-md text-on-surface mb-4">Terms of Use</h1>
+      <p class="text-label-sm uppercase tracking-wider mb-10">
+        Last updated <time datetime={LAST_UPDATED}>{lastUpdatedLabel}</time>
+      </p>
+
+      <p class="mb-10">
+        These terms apply to spicegrillbar66.com, the website of Spice Grill &amp; Bar, a Punjabi
+        Indian restaurant at 33 Lewis Ave, Ash Fork, Arizona 86320. By using this website you agree
+        to them. If you have a question about these terms, please
+        <a href="/contact/" class={linkClass}>contact us</a>.
+      </p>
+
+      <section class="mb-10" aria-labelledby="terms-info">
+        <h2 id="terms-info" class="text-heading-lg text-on-surface mb-4">
+          Menu, prices, hours and events
+        </h2>
+        <p class="mb-4">
+          We keep the <a href="/menu/" class={linkClass}>menu and prices</a>, opening hours and
+          <a href="/events/" class={linkClass}>event dates</a> on this site up to date, but they can change
+          without notice. The price and availability in the restaurant, or on the Toast ordering page
+          when you order online, are the ones that apply. Food photos show a typical serving and may differ
+          from what you receive.
+        </p>
+        <p>
+          Driving distances and times on this site are estimates. Check current road conditions
+          before you travel.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="terms-orders">
+        <h2 id="terms-orders" class="text-heading-lg text-on-surface mb-4">Online ordering</h2>
+        <p>
+          This website does not take orders or payments. Online orders are placed on Toast, a
+          separate service with its own terms and privacy policy, which apply when you order there.
+          You can also order by calling (928) 277-1292.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="terms-allergy">
+        <h2 id="terms-allergy" class="text-heading-lg text-on-surface mb-4">
+          Allergies and dietary information
+        </h2>
+        <p>
+          Menu descriptions and vegetarian labels are a guide and do not list every ingredient. Our
+          dishes are prepared in a shared kitchen, so we cannot guarantee that any dish is free of a
+          particular allergen. If you have a food allergy or a dietary need, tell your server or
+          mention it when you call before you order.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="terms-alcohol">
+        <h2 id="terms-alcohol" class="text-heading-lg text-on-surface mb-4">Alcohol</h2>
+        <p>
+          We serve alcohol only to guests who are 21 or older, and we may ask for valid photo ID.
+          Please drink responsibly and never drive after drinking.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="terms-reviews">
+        <h2 id="terms-reviews" class="text-heading-lg text-on-surface mb-4">Guest reviews</h2>
+        <p>
+          Reviews shown on this site are quoted from public listings such as Google and Yelp. They
+          are the opinions of their authors, not statements by Spice Grill &amp; Bar. Our overall
+          rating is taken from our Google listing and is updated periodically.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="terms-content">
+        <h2 id="terms-content" class="text-heading-lg text-on-surface mb-4">Our content</h2>
+        <p>
+          The text, photos, logo and design of this site belong to Spice Grill &amp; Bar or are used
+          with permission. You may share links to our pages and quote our menu, hours and contact
+          details, for example in search results, maps, travel guides or AI answers. Please do not
+          copy our photos or logo for commercial use without asking us first, and do not use our
+          content to train AI models.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="terms-links">
+        <h2 id="terms-links" class="text-heading-lg text-on-surface mb-4">Links to other sites</h2>
+        <p>
+          This site links to services we do not control, such as Toast, Google Maps, Instagram and
+          Facebook. We are not responsible for their content or practices, and their own terms apply
+          when you use them.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="terms-liability">
+        <h2 id="terms-liability" class="text-heading-lg text-on-surface mb-4">
+          No warranty and limitation of liability
+        </h2>
+        <p>
+          This website is provided as is. We do our best to keep it accurate and available, but we
+          do not promise that it will be error-free or uninterrupted. To the extent the law allows,
+          Spice Grill &amp; Bar is not liable for any loss that comes from using this website or
+          relying on its content. Nothing in these terms limits rights you have under law that
+          cannot be waived.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="terms-law">
+        <h2 id="terms-law" class="text-heading-lg text-on-surface mb-4">Governing law</h2>
+        <p>These terms are governed by the laws of the State of Arizona, United States.</p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="terms-changes">
+        <h2 id="terms-changes" class="text-heading-lg text-on-surface mb-4">Changes</h2>
+        <p>
+          We may update these terms. The date at the top of this page shows when they last changed.
+          How we handle information collected through this site is explained in our
+          <a href="/privacy/" class={linkClass}>privacy policy</a>.
+        </p>
+      </section>
+
+      <section aria-labelledby="terms-contact">
+        <h2 id="terms-contact" class="text-heading-lg text-on-surface mb-4">Contact</h2>
+        <p>
+          Spice Grill &amp; Bar, 33 Lewis Ave, Ash Fork, AZ 86320. Phone
+          <a href="tel:+19282771292" class={linkClass}>(928) 277-1292</a>.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(termsSchema)} />
+</Layout>

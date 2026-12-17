@@ -385,6 +385,9 @@ const INLINE_LINK_PAGES = [
   'directions/index.html',
   'near-grand-canyon/index.html',
   'near-williams/index.html',
+  'contact/index.html',
+  'privacy/index.html',
+  'terms/index.html',
 ];
 const MIN_INLINE_LINKS = 2;
 if (fs.existsSync(path.join(ROOT_DIR, 'dist'))) {

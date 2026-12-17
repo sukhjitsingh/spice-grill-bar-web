@@ -24,6 +24,9 @@ const PAGE_SOURCES = {
   '/directions/': ['src/pages/directions.astro'],
   '/near-grand-canyon/': ['src/pages/near-grand-canyon.astro', 'src/data/menu.json'],
   '/near-williams/': ['src/pages/near-williams.astro', 'src/data/menu.json'],
+  '/contact/': ['src/pages/contact.astro'],
+  '/privacy/': ['src/pages/privacy.astro'],
+  '/terms/': ['src/pages/terms.astro'],
 };
 const BUILD_DATE = new Date().toISOString();
 

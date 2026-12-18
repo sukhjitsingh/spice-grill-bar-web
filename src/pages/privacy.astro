@@ -1,0 +1,180 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+// Bump when the wording below changes.
+const LAST_UPDATED = '2026-12-17';
+const lastUpdatedLabel = new Date(`${LAST_UPDATED}T12:00:00Z`).toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+});
+
+const linkClass =
+  'text-primary-container underline underline-offset-2 hover:opacity-80 transition-opacity';
+
+const privacySchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': 'https://spicegrillbar66.com/privacy/#webpage',
+  url: 'https://spicegrillbar66.com/privacy/',
+  name: 'Privacy Policy',
+  isPartOf: { '@id': 'https://spicegrillbar66.com/#website' },
+  publisher: { '@id': 'https://spicegrillbar66.com/#organization' },
+  dateModified: LAST_UPDATED,
+  inLanguage: 'en',
+};
+---
+
+<Layout
+  title="Privacy Policy | Spice Grill & Bar, Ash Fork, AZ"
+  description="How the Spice Grill & Bar website handles your information: Google Analytics cookies, Google Maps, Toast online ordering and your choices. No sign-ups or forms."
+  ogTitle="Privacy Policy — Spice Grill & Bar"
+  ogDescription="What the Spice Grill & Bar website collects, why, and the choices you have."
+>
+  <main class="pt-32 pb-24 px-6 bg-surface-container-lowest min-h-screen">
+    <article class="max-w-3xl mx-auto text-body-lg text-on-surface-variant">
+      <h1 class="text-[1.875rem] md:text-display-md text-on-surface mb-4">Privacy Policy</h1>
+      <p class="text-label-sm uppercase tracking-wider mb-10">
+        Last updated <time datetime={LAST_UPDATED}>{lastUpdatedLabel}</time>
+      </p>
+
+      <p class="mb-10">
+        This policy explains what information spicegrillbar66.com, the website of Spice Grill &amp;
+        Bar in Ash Fork, Arizona, collects when you visit, and what we do with it. The short
+        version: the site has no accounts, sign-ups or forms, and it does not ask for your name,
+        email or payment details. It uses Google Analytics to count visits.
+      </p>
+
+      <section class="mb-10" aria-labelledby="privacy-analytics">
+        <h2 id="privacy-analytics" class="text-heading-lg text-on-surface mb-4">
+          Analytics (Google Analytics)
+        </h2>
+        <p class="mb-4">
+          We use Google Analytics 4, loaded through Google Tag Manager, to understand how people
+          find and use the site, for example which pages are popular and whether visitors arrive
+          from search, maps or social media. It sets first-party cookies (named <code>_ga</code> and
+          <code>_ga_</code> followed by an ID) and collects information such as the pages you view, the
+          site that referred you, your device and browser type, and your approximate location derived
+          from your IP address.
+        </p>
+        <p class="mb-4">
+          When you tap a phone number or a directions link, the site also records that a Call or
+          Directions tap happened, so we can see how many visitors go on to call or visit us. It
+          does not record your phone number or your location.
+        </p>
+        <p>
+          Google processes this information under its own privacy policy. You can read
+          <a
+            href="https://policies.google.com/technologies/partner-sites"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-primary-container underline underline-offset-4 hover:opacity-80 transition-opacity"
+            >how Google uses information from sites that use its services</a
+          >.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="privacy-maps">
+        <h2 id="privacy-maps" class="text-heading-lg text-on-surface mb-4">Google Maps</h2>
+        <p>
+          The home page and our <a href="/directions/" class={linkClass}>directions page</a> show an embedded
+          Google Map, which loads when you scroll near it. Like any content loaded from Google, the map
+          sends your IP address and browser details to Google, and Google may set its own cookies. Links
+          that open Google Maps take you to Google's site.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="privacy-storage">
+        <h2 id="privacy-storage" class="text-heading-lg text-on-surface mb-4">
+          Storage in your browser
+        </h2>
+        <p>
+          If you switch between light and dark mode, your choice is saved in your browser's local
+          storage so the site remembers it. A Call or Directions tap that opens another page of the
+          site is held briefly in session storage until the next page has loaded, then sent to
+          Google Analytics as described above. Neither is sent anywhere else, and both stay on your
+          device.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="privacy-orders">
+        <h2 id="privacy-orders" class="text-heading-lg text-on-surface mb-4">
+          Online ordering and social media
+        </h2>
+        <p>
+          Online orders are placed on Toast, not on this website. Toast collects the name, phone
+          number, email and payment details needed for your order under its own privacy policy. Our
+          links to Instagram, Facebook, Google and Yelp take you to those services, whose own
+          privacy policies apply.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="privacy-hosting">
+        <h2 id="privacy-hosting" class="text-heading-lg text-on-surface mb-4">Hosting</h2>
+        <p>
+          Like most websites, our web host keeps standard server logs, such as IP addresses, browser
+          type, the pages requested and the time of each request, to run and secure the site.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="privacy-use">
+        <h2 id="privacy-use" class="text-heading-lg text-on-surface mb-4">
+          How we use and share information
+        </h2>
+        <p>
+          We use what the site collects only to understand how the site is used and to improve it.
+          We do not sell it. It is shared only with the service providers named on this page, which
+          process it to provide their services.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="privacy-choices">
+        <h2 id="privacy-choices" class="text-heading-lg text-on-surface mb-4">Your choices</h2>
+        <ul class="list-disc pl-6 space-y-2">
+          <li>Block or delete cookies in your browser settings. The site works without them.</li>
+          <li>
+            Install Google's
+            <a
+              href="https://tools.google.com/dlpage/gaoptout"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-primary-container underline underline-offset-4 hover:opacity-80 transition-opacity"
+              >Google Analytics opt-out browser add-on</a
+            >.
+          </li>
+          <li>Use a browser or extension that blocks analytics scripts.</li>
+        </ul>
+      </section>
+
+      <section class="mb-10" aria-labelledby="privacy-children">
+        <h2 id="privacy-children" class="text-heading-lg text-on-surface mb-4">Children</h2>
+        <p>
+          This site is meant for a general audience and is not directed at children under 13. We do
+          not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section class="mb-10" aria-labelledby="privacy-changes">
+        <h2 id="privacy-changes" class="text-heading-lg text-on-surface mb-4">Changes</h2>
+        <p>
+          We may update this policy. The date at the top of this page shows when it last changed.
+          The rules for using this site are in our <a href="/terms/" class={linkClass}
+            >terms of use</a
+          >.
+        </p>
+      </section>
+
+      <section aria-labelledby="privacy-contact">
+        <h2 id="privacy-contact" class="text-heading-lg text-on-surface mb-4">Contact</h2>
+        <p>
+          For questions about this policy, call Spice Grill &amp; Bar at (928) 277-1292 or visit us
+          at 33 Lewis Ave, Ash Fork, AZ 86320. All our details are on the
+          <a href="/contact/" class={linkClass}>contact page</a>.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(privacySchema)} />
+</Layout>

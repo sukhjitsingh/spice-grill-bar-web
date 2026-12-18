@@ -46,6 +46,7 @@ File-based routing via `/src/pages/`. Pages:
 - `directions.astro` — GEO page with per-city driving directions and Maps embed
 - `near-williams.astro` — GEO page targeting Williams / Kaibab Estates queries
 - `events.astro` — Karaoke (biweekly, computed from `anchorDate`) and Paint & Sip (dated entries) from `src/data/events.json`; emits Event JSON-LD via `EventSchema.astro`
+- `contact.astro`, `privacy.astro`, `terms.astro` — Contact page (phone, address, hours, Toast, socials; `ContactPage` JSON-LD) and the legal pages. Linked from the footer on every page (Contact under Explore, Privacy and Terms in the bottom bar) because AI agents look for them to judge whether a site is a real business. The privacy policy describes GA4, the Google Maps embed, `localStorage`/`sessionStorage` use and Toast: update it when adding a tracker, embed or form. Bump `LAST_UPDATED` in a legal page when its wording changes
 
 ### Data Layer
 

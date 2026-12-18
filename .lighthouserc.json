@@ -9,7 +9,10 @@
         "/directions/",
         "/faq/",
         "/events/",
-        "/menu/"
+        "/menu/",
+        "/contact/",
+        "/privacy/",
+        "/terms/"
       ],
       "numberOfRuns": 3
     },

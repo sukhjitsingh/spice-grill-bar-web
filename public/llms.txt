@@ -78,6 +78,9 @@ Vegetarian and vegan options available, including Shahi Paneer, Dal Tadka, Aloo 
 - [Near Grand Canyon](https://spicegrillbar66.com/near-grand-canyon/): distance from the Grand Canyon South Rim and nearby cities, and what to order
 - [Near Williams](https://spicegrillbar66.com/near-williams/): distance from Williams and Kaibab Estates West, and what to order
 - [Events](https://spicegrillbar66.com/events/): upcoming Karaoke Night and Paint & Sip dates
+- [Contact](https://spicegrillbar66.com/contact/): phone, address, hours, online ordering and social media
+- [Privacy Policy](https://spicegrillbar66.com/privacy/): what the website collects (Google Analytics, Google Maps) and your choices
+- [Terms of Use](https://spicegrillbar66.com/terms/): website terms, allergy and alcohol notes, governing law (Arizona)
 - [Full AI documentation](https://spicegrillbar66.com/llms-full.txt): everything in this file plus the full menu with prices
 
 ## Optional

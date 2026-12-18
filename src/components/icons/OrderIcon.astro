@@ -1,0 +1,12 @@
+---
+// Shopping bag, used on Order Online buttons. Same lucide icon as the React header. Decorative: pair it with visible text.
+import { ShoppingBag } from 'lucide-react';
+
+interface Props {
+  class?: string;
+}
+
+const { class: className = 'w-4 h-4' } = Astro.props;
+---
+
+<ShoppingBag className={`shrink-0 ${className}`} aria-hidden="true" focusable="false" />

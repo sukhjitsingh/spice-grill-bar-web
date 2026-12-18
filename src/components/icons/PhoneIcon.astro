@@ -1,0 +1,12 @@
+---
+// Phone handset, used beside phone numbers and Call buttons. Same lucide icon as the React header. Decorative: pair it with visible text.
+import { Phone } from 'lucide-react';
+
+interface Props {
+  class?: string;
+}
+
+const { class: className = 'w-4 h-4' } = Astro.props;
+---
+
+<Phone className={`shrink-0 ${className}`} aria-hidden="true" focusable="false" />
